@@ -59,15 +59,10 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
-
 <img width="838" height="727" alt="image" src="https://github.com/user-attachments/assets/9f1d7947-c0f4-42c1-be09-b936e0e9c325" />
-
 <img width="672" height="720" alt="image" src="https://github.com/user-attachments/assets/844876f4-8831-4e27-91e6-1494a2b81185" />
-
 <img width="775" height="712" alt="image" src="https://github.com/user-attachments/assets/87dc5db3-bc48-4513-a7a6-83968f4a68f4" />
-
 <img width="783" height="630" alt="image" src="https://github.com/user-attachments/assets/b55bc855-fe4a-4d10-9d6d-64f6cfb157a2" />
-
 <img width="780" height="635" alt="image" src="https://github.com/user-attachments/assets/d636b24b-0089-4ec3-880b-4f5b9bc9d611" />
 
 ### Name: SUVETHA K M S
